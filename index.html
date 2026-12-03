@@ -498,6 +498,31 @@ button{transition-timing-function:var(--motion-ui)!important}
 #scroll-gold-ribbon{width:100%!important;transform:scaleX(0);transform-origin:left;transition:none;box-shadow:none}
 @media(max-width:640px){header .paper-style-control{order:5}.motion-card{border-radius:12px}#hero-3d-stage{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.motion-card{opacity:1!important;transform:none!important}.parallax-el{transform:none!important}#gold-cursor-ring,#gold-cursor-dot{display:none!important}#hero-sculpture-pivot{transform:none!important}}
+</style><style id="premium-motion">
+/* Cinematic paper motion: action, residue, then stillness. */
+.hero-line-inner{animation:none;transform:none;opacity:1}.gold-leaf-text{animation:none!important;background-position:40% 50%}
+#hero-sculpture-pivot,#hero-layer-gold,#hero-layer-vellum,#hero-layer-front{transition:none!important}
+#hero-layer-gold,#hero-layer-vellum,#hero-layer-front{transform-origin:12% 50%;overflow:hidden}
+.hero-foil-pass{position:absolute;inset:-20% -50%;pointer-events:none;background:linear-gradient(105deg,transparent 38%,#fff5d5a0 48%,#6e4a1e40 54%,transparent 63%);transform:translateX(-100%);opacity:0}
+.anim-el{transform-style:preserve-3d}.anim-el>*{backface-visibility:hidden}
+.anim-el [style*="foilSweepGlint"]{animation-iteration-count:1!important;animation-duration:.8s!important}
+.anim-el[style*="embossBreathe"]{box-shadow:-1px -1px 2px #fff9,2px 3px 5px #11100e17,8px 16px 24px -20px #11100e40}
+.marquee-track,.marquee-track-reverse{animation:none;transform:none}.marquee-track-reverse{display:none}#parallax-bg-layer [style*="floatMote"]{animation:none!important}
+.inspector-open #preset-grid .anim-el,.inspector-open #preset-grid .anim-el *,.page-idle .anim-el,.page-idle .anim-el *{animation-play-state:paused!important}
+.inspector-curtain{position:absolute;inset:0;background:#efe8d8;border-left:1px solid #c59b43;z-index:8;pointer-events:none;transform-origin:left}
+.stock-noir .inspector-curtain{background:#171719;border-color:#ed3131}
+@keyframes miuraFold{0%,8%{transform:rotateX(-65deg) rotateY(18deg) scale(.9);opacity:.35}12%{transform:rotateX(-67deg) rotateY(18deg) scale(.9);opacity:.5}44%,79%{transform:rotateX(0) rotateY(0) scale(1);opacity:1}100%{transform:rotateX(-65deg) rotateY(18deg) scale(.9);opacity:.35}}
+@keyframes accordionLuxury{0%,12%{transform:scaleX(.45) skewY(2deg)}45%,80%{transform:scaleX(1) skewY(0)}100%{transform:scaleX(.45) skewY(2deg)}}
+@keyframes craneWingOscillate{0%,10%{transform:rotateY(-35deg) rotateZ(-2deg)}15%{transform:rotateY(-37deg) rotateZ(-2deg)}47%{transform:rotateY(27deg) rotateZ(1deg)}56%,77%{transform:rotateY(26deg) rotateZ(0)}100%{transform:rotateY(-35deg) rotateZ(-2deg)}}
+@keyframes envelopeFlapFold{0%,12%{transform:rotateX(-75deg)}18%{transform:rotateX(-77deg)}49%,80%{transform:rotateX(0)}100%{transform:rotateX(-75deg)}}
+@keyframes waxStampImpact{0%,10%{transform:translateY(-18px) scale(1.12) rotate(-7deg);opacity:0}31%{transform:translateY(0) scaleX(1.025) scaleY(.96) rotate(-2deg);opacity:1}42%,83%{transform:translateY(0) scale(1) rotate(-2deg);opacity:1}100%{transform:translateY(-10px) scale(1.02) rotate(-4deg);opacity:0}}
+@keyframes embossBreathe{0%,12%{transform:translateY(3px) scale(.985);opacity:.75}45%,82%{transform:translateY(0) scale(1);opacity:1}100%{transform:translateY(3px) scale(.985);opacity:.75}}
+@keyframes typewriterLuxury{0%,12%{transform:translateY(105%);opacity:0}48%,82%{transform:translateY(0);opacity:1}100%{transform:translateY(-105%);opacity:0}}
+@keyframes inkBleedVellum{0%,15%{transform:scale(.35);opacity:.9}60%,82%{transform:scale(1.15);opacity:.55}100%{transform:scale(.35);opacity:.9}}
+@keyframes polaroidDrop{0%,12%{transform:translateY(-22px) rotate(-3deg);opacity:0}48%,84%{transform:translateY(0) rotate(1deg);opacity:1}100%{transform:translateY(-14px) rotate(-2deg);opacity:0}}
+@keyframes draftingStroke{0%,12%{stroke-dashoffset:0;transform:scaleX(.15);opacity:0}52%,82%{stroke-dashoffset:0;transform:scaleX(1);opacity:1}100%{stroke-dashoffset:0;transform:scaleX(.15);opacity:0}}
+@keyframes redPencilCircle{0%,12%{stroke-dashoffset:0;transform:scale(.85) rotate(-3deg);opacity:0}50%,82%{stroke-dashoffset:0;transform:scale(1) rotate(0);opacity:1}100%{stroke-dashoffset:0;transform:scale(.85);opacity:0}}
+@media(prefers-reduced-motion:reduce){.hero-line-inner{transform:none!important;opacity:1!important}#hero-layer-gold,#hero-layer-vellum,#hero-layer-front{opacity:1!important}.hero-foil-pass,.inspector-curtain{display:none!important}.anim-el[style*="opacity"],.anim-el [style*="opacity"]{opacity:1!important}}
 </style></head>
 <body class="min-h-screen flex flex-col selection:bg-wax selection:text-ivory">
   <noscript><section style="padding:2rem"><h2>Atelier Papier — 100 Paper Studies</h2><p>JavaScript enables motion, search and the inspector. The archive remains available below.</p><ol><li>Miura-Ori Tessellation</li><li>Crane Wing Flap</li><li>Accordion Pleat Bellows</li><li>Diamond Lotus Fold</li><li>Atelier Envelope Unfold</li><li>Z-Fold Brochure</li><li>Dog-Ear Corner Curl</li><li>Paper Dart Glide</li><li>Keepsake Box Lid Pop</li><li>Modular Star Bloom</li><li>Molten Crimson Wax Stamp</li><li>24k Gold Leaf Shimmer</li><li>Blind Deboss Monogram</li><li>Foil Ribbon Weave</li><li>Gilded Edge Glint</li><li>Notary Wafer Emboss</li><li>Gold Dust Sprinkle</li><li>Signet Ring Impress</li><li>Foil Frame Hairline</li><li>Royal Wax Crest Pulse</li><li>Jagged Deckle Tear</li><li>Kirigami Lattice Pop-Up</li><li>Topographic Shadowbox</li><li>Atelier Scissor Trim</li><li>Deckled Strip Slide</li><li>Guillotine Diagonal Shear</li><li>Perforated Ticket Detach</li><li>X-Acto Aperture Window</li><li>Papercut Botanical Arch</li><li>Gold Confetti Punch</li><li>Vogue Masked Serif Rise</li><li>Typewriter Ribbon Strike</li><li>Gold Underline Draw</li><li>Kinetic Split-Flap</li><li>Marginalia Note Slide</li><li>Broadsheet Masthead Slam</li><li>Redacted Censor Bar</li><li>Champagne Highlighter</li><li>3x5 Archive Card Flip</li><li>Drop-Cap Foil Illuminate</li><li>Frosted Vellum Drift</li><li>Botanical Specimen Shadow</li><li>Layered Glassine Peel</li><li>Ink Bleed Through Vellum</li><li>Vellum Belly-Band Slide</li><li>Tracing Overlay Register</li><li>Soft Focus Depth Reveal</li><li>Vellum Pocket Insert</li><li>Shadow Puppet Silhouette</li><li>Duplex Stock Crossfade</li><li>Golden Ratio Compass Arc</li><li>Architectural Elevation</li><li>Red-Pencil Revision Loop</li><li>Isometric Pavilion Pop-Up</li><li>Vernier Caliper Measure</li><li>Registration Crop Snap</li><li>Prussian Cyanotype Draw</li><li>Section Cut Datum Slide</li><li>Brass Stencil Plate</li><li>2H Graphite Grid Plot</li><li>Fountain Pen Nib Stroke</li><li>Brass Skeleton Key Turn</li><li>Atelier Sketchbook Flip</li><li>Optical Loupe Inspection</li><li>Silk Bookmark Tassel</li><li>Gold Paperclip Slide</li><li>Canary Memo Corner Lift</li><li>Brass Map Tack Pin</li><li>Embossed Folder Tab</li><li>Calligraphy Blotter Rock</li><li>12fps Paper Boil</li><li>Instant Polaroid Drop</li><li>Collage Cut-Out Jitter</li><li>Gilded Pinwheel Spin</li><li>Atelier Matchbook Flip</li><li>Brass Brad Puppet Hinge</li><li>Flipbook Corner Riffle</li><li>Washi Tape Corner Stick</li><li>Pantone Fan Deck Spread</li><li>Corrugated Tier Stack</li><li>Folded Paper Bar Rise</li><li>Origami Pie Wedge</li><li>Gilded Timeline Ribbon</li><li>Stacked Index Metrics</li><li>Fountain Pen Trend Line</li><li>Chronometer Dial Sweep</li><li>Vellum Venn Intersection</li><li>Cartography Pin Drop</li><li>Roman Tally Counter</li><li>Ledger Row Gold Highlight</li><li>Theater Paper Curtain</li><li>Page-Turn Curl Wipe</li><li>Venetian Paper Slats</li><li>Iris Aperture Fold</li><li>Silk Ribbon Unspool</li><li>Broadsheet Spin In</li><li>Slipcase Sleeve Slide</li><li>Parchment Scroll Unfurl</li><li>Polaroid Deck Deal</li><li>Grand Finale Wax Seal</li></ol></section></noscript><!-- Cotton Fiber Grain Overlay -->
@@ -1084,7 +1109,7 @@ button{transition-timing-function:var(--motion-ui)!important}
     ];
 
     const PRESETS = PRESET_DEFINITIONS.map((item, idx) => {
-      const num = idx + 1;
+      item={...item,dur:Math.round(item.dur*1.12*10)/10,ease:/wax|seal|tab/i.test(item.name)?'cubic-bezier(.2,.9,.3,1.08)':item.cat==='stopmotion'?'steps(4,end)':(['origami','transitions','vellum'].includes(item.cat)?'cubic-bezier(.76,0,.2,1)':'cubic-bezier(.16,1,.3,1)')};const num = idx + 1;
       const codeId = String(num).padStart(3, '0');
       const slug = item.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
       return {
@@ -1338,74 +1363,8 @@ button{transition-timing-function:var(--motion-ui)!important}
       }
     }
 
-    function buildHtmlCssSnippet(item, codeId, slug) {
-      return `<!-- ATELIER PAPIER #${codeId}: ${item.name} -->
-<div class="atelier-paper-stage">
-  <div class="atelier-preset-${slug}">
-    <span class="atelier-eyebrow">300GSM COTTON // #${codeId}</span>
-    <h3 class="atelier-heading">${item.name}</h3>
-  </div>
-</div>
-
-<style>
-  .atelier-paper-stage {
-    perspective: 900px;
-    background: #F8F5EE;
-    border: 1px solid rgba(197, 155, 67, 0.45);
-    padding: 3rem;
-    display: grid;
-    place-items: center;
-  }
-
-  .atelier-preset-${slug} {
-    background: #EFE8D8;
-    color: #11100E;
-    padding: 1.25rem 1.75rem;
-    border: 1px solid rgba(17, 16, 14, 0.2);
-    box-shadow: 0 18px 38px -8px rgba(17, 16, 14, 0.12);
-    animation: atelier-${slug} ${item.dur}s ${item.ease} infinite;
-  }
-
-  @keyframes atelier-${slug} {
-    0%, 12% { transform: translateY(14px) rotateX(-22deg); opacity: 0; }
-    48%, 82% { transform: translateY(0) rotateX(0deg); opacity: 1; }
-    100% { transform: translateY(-8px) rotateX(14deg); opacity: 0; }
-  }
-</style>`;
-    }
-
-    function buildGsapSnippet(item, codeId, slug) {
-      return `// GSAP 3 Choreography — Atelier Papier #${codeId}: ${item.name}
-// https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js
-
-const tl = gsap.timeline({
-  repeat: -1,
-  repeatDelay: 0.45,
-  defaults: {
-    duration: ${(item.dur * 0.45).toFixed(2)},
-    ease: "power3.out"
-  }
-});
-
-tl.fromTo(".atelier-preset-${slug}",
-  {
-    opacity: 0,
-    y: 18,
-    rotationX: -26,
-    transformPerspective: 900
-  },
-  {
-    opacity: 1,
-    y: 0,
-    rotationX: 0
-  }
-).to(".atelier-preset-${slug}", {
-  opacity: 0,
-  y: -10,
-  delay: 0.65,
-  ease: "power2.in"
-});`;
-    }
+    function buildHtmlCssSnippet(){return '';}
+function buildGsapSnippet(){return '';}
 
     /* ==========================================================================
        STATE & DOM REFERENCES
@@ -1513,29 +1472,24 @@ tl.fromTo(".atelier-preset-${slug}",
     const heroLayerVellum = document.getElementById('hero-layer-vellum');
     const heroLayerFront = document.getElementById('hero-layer-front');
 
-    heroStage.addEventListener('mousemove', (e) => {
-      if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const rect = heroStage.getBoundingClientRect();
-      const nx = (e.clientX - rect.left) / rect.width - 0.5;
-      const ny = (e.clientY - rect.top) / rect.height - 0.5;
-      heroPivot.style.transform = `rotateY(${nx * 10}deg) rotateX(${-ny * 8}deg)`;
-    });
+    heroStage.addEventListener('mousemove',e=>{if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const r=heroBounds||heroStage.getBoundingClientRect();heroTiltY(Math.max(-4,Math.min(4,((e.clientX-r.left)/r.width-.5)*8)));heroTiltX(Math.max(-3,Math.min(3,-((e.clientY-r.top)/r.height-.5)*6)))});
 
-    heroStage.addEventListener('mouseleave', () => {
-      heroPivot.style.transform = 'rotateY(0deg) rotateX(0deg)';
-    });
+    heroStage.addEventListener('mouseleave',()=>{heroTiltX(0);heroTiltY(0)});
 
-    function toggleHeroUnfold() {
-      state.heroUnfolded = !state.heroUnfolded;
-      if (state.heroUnfolded) {
-        heroLayerGold.style.transform = 'translate3d(-52px, -18px, 15px) rotate(-18deg)';
-        heroLayerVellum.style.transform = 'translate3d(48px, 14px, 38px) rotate(14deg)';
-        heroLayerFront.style.transform = 'translate3d(0px, 0px, 68px) rotate(0deg) scale(1.04)';
-      } else {
-        heroLayerGold.style.transform = 'translateZ(10px) rotate(-6deg)';
-        heroLayerVellum.style.transform = 'translateZ(28px) rotate(4deg)';
-        heroLayerFront.style.transform = 'translateZ(48px) rotate(0deg)';
-      }
-    }
+    let heroTimeline=null,heroIntro=null;
+function toggleHeroUnfold() {
+ if(heroTimeline)heroTimeline.kill();if(heroIntro?.isActive())heroIntro.progress(1).kill();
+ state.heroUnfolded=!state.heroUnfolded;
+ const open=state.heroUnfolded;
+ document.getElementById('hero-unfold-trigger').setAttribute('aria-pressed',String(open));
+ heroStage.setAttribute('aria-pressed',String(open));
+ const t=heroTimeline=gsap.timeline({defaults:{duration:.78,ease:'power2.inOut',overwrite:true}});
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){t.set(heroLayerGold,{x:open?-32:0,y:0,z:10,rotation:open?-12:-6}).set(heroLayerVellum,{x:open?30:0,y:0,z:28,rotation:open?9:4}).set(heroLayerFront,{z:open?64:48,rotationY:0});return;}
+ t.to(heroLayerGold,{x:open?-42:0,y:open?-10:0,z:10,rotation:open?-14:-6},0)
+ .to(heroLayerVellum,{x:open?36:0,y:open?8:0,z:28,rotation:open?10:4},.08)
+ .to(heroLayerFront,{z:open?68:48,rotationY:open?-7:0},.14);
+ const sheen=heroLayerGold.querySelector('.hero-foil-pass');if(sheen)t.fromTo(sheen,{xPercent:-100,opacity:0},{xPercent:100,opacity:.75,duration:.75,ease:'power2.inOut'},.48).set(sheen,{opacity:0});
+}
 
     heroStage.addEventListener('click', toggleHeroUnfold);
     document.getElementById('hero-unfold-trigger').addEventListener('click', toggleHeroUnfold);
@@ -1691,23 +1645,6 @@ tl.fromTo(".atelier-preset-${slug}",
       gridEl.querySelectorAll('.motion-card').forEach((cardEl) => {
         cardObserver.observe(cardEl);
 
-        // 3D Tilt & Specular Gold Sheen Tracking on Hover
-        cardEl.addEventListener('mousemove', (e) => {
-          const rect = cardEl.getBoundingClientRect();
-          const x = e.clientX - rect.left;
-          const y = e.clientY - rect.top;
-          const nx = x / rect.width - 0.5;
-          const ny = y / rect.height - 0.5;
-          cardEl.style.transitionDelay = '0ms';
-          cardEl.style.transform = `perspective(900px) rotateY(${nx * 10}deg) rotateX(${-ny * 10}deg) translateY(-4px)`;
-          cardEl.style.setProperty('--mx', `${x}px`);
-          cardEl.style.setProperty('--my', `${y}px`);
-        });
-
-        cardEl.addEventListener('mouseleave', () => {
-          cardEl.style.transform = 'perspective(900px) rotateY(0deg) rotateX(0deg) translateY(0px)';
-        });
-
         cardEl.addEventListener('click', (e) => {
           if (e.target.closest('[data-action="replay"]')) {
             e.stopPropagation();
@@ -1733,18 +1670,15 @@ tl.fromTo(".atelier-preset-${slug}",
     const inspectorStageContent = document.getElementById('inspector-stage-content');
     const inspectorCodeBlock = document.getElementById('inspector-code-block');
 
-    inspectorStageBox.addEventListener('mousemove', (e) => {
-      const rect = inspectorStageBox.getBoundingClientRect();
-      const nx = (e.clientX - rect.left) / rect.width - 0.5;
-      const ny = (e.clientY - rect.top) / rect.height - 0.5;
-      inspectorStageContent.style.transform = `scale(1.25) rotateY(${nx * 24}deg) rotateX(${-ny * 20}deg)`;
-    });
+    inspectorStageBox.addEventListener('mousemove',()=>{});
 
     inspectorStageBox.addEventListener('mouseleave', () => {
       inspectorStageContent.style.transform = 'scale(1.25) rotateY(0deg) rotateX(0deg)';
     });
 
-    function openInspector(num) {
+    let inspectorReturnFocus=null,closingInspector=false;
+function openInspector(num) {
+ if(closingInspector)return;inspectorReturnFocus=document.activeElement;document.documentElement.classList.add('inspector-open');document.body.style.overflow='hidden';
       const preset = PRESETS.find((p) => p.num === num);
       if (!preset) return;
       state.inspectedPreset = preset;
@@ -1763,13 +1697,17 @@ tl.fromTo(".atelier-preset-${slug}",
 
       inspectorModal.classList.remove('hidden');
       inspectorModal.classList.add('flex');
+ document.getElementById('close-inspector-btn').focus();
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const curtain=document.createElement('div');curtain.className='inspector-curtain';inspectorStageBox.append(curtain);curtain.animate([{transform:'translateX(0)'},{transform:'translateX(105%)'}],{duration:550,easing:'cubic-bezier(.76,0,.2,1)'}).onfinish=()=>curtain.remove();}
     }
 
-    function closeInspector() {
-      inspectorModal.classList.add('hidden');
-      inspectorModal.classList.remove('flex');
-      state.inspectedPreset = null;
-    }
+    function closeInspector(){
+ if(closingInspector||inspectorModal.classList.contains('hidden'))return;closingInspector=true;
+ const finish=()=>{inspectorModal.classList.add('hidden');inspectorModal.classList.remove('flex');document.documentElement.classList.remove('inspector-open');document.body.style.overflow='';inspectorStageContent.innerHTML='';state.inspectedPreset=null;closingInspector=false;if(inspectorReturnFocus?.isConnected)inspectorReturnFocus.focus();};
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){finish();return;}
+ const curtain=document.createElement('div');curtain.className='inspector-curtain';inspectorStageBox.append(curtain);curtain.animate([{transform:'translateX(-105%)'},{transform:'translateX(0)'}],{duration:450,easing:'cubic-bezier(.76,0,.2,1)'}).onfinish=()=>{curtain.remove();finish()};
+}
+inspectorModal.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const nodes=[...inspectorModal.querySelectorAll('button,a,input,select,[tabindex="0"]')].filter(n=>n.offsetParent!==null);const first=nodes[0],last=nodes.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}});
 
     function syncInspectorPlayback() {
       const playPauseBtn = document.getElementById('inspector-playpause-btn');
@@ -1787,12 +1725,15 @@ tl.fromTo(".atelier-preset-${slug}",
     }
 
     function renderInspectorCode() {
-      if (!state.inspectedPreset) return;
-      inspectorCodeBlock.textContent =
-        state.codeTab === 'htmlcss'
-          ? state.inspectedPreset.htmlCssSnippet
-          : state.inspectedPreset.gsapSnippet;
-    }
+ if(!state.inspectedPreset)return;
+ const p=state.inspectedPreset,stock=Object.keys(STOCK_LABELS).find(s=>inspectorStageBox.classList.contains(s))||'stock-ivory';
+ if(state.codeTab==='htmlcss'){
+ const css=[...document.querySelectorAll('style')].map(s=>s.textContent).filter(s=>!s.includes('@font-face')).join('\n');
+ inspectorCodeBlock.textContent='<!doctype html>\n<html lang="en"'+(stock==='stock-noir'?' class="brand-noir"':'')+'><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+p.name+'</title>\n<!-- Exact specimen markup and shared animation rules. Portable preview uses system fonts; the archive embeds its fonts. No CDN required. -->\n<style>'+css+'</style>\n<div id="specimen" class="inspector-stage-box stage-3d '+stock+'" style="min-height:320px;display:grid;place-items:center;--speed-mult:'+state.speed+'">'+p.stageHTML+'</div></html>';
+ }else{
+ inspectorCodeBlock.textContent='// '+p.name+' — controller for the exact HTML + CSS specimen.\n// GSAP 3.12.5 is already bundled inside this index.html; no CDN.\n// The CSS keyframes retain the authored easing, crease origins and stillness.\nconst specimen = document.querySelector("#specimen");\nconst animations = specimen.getAnimations({ subtree: true });\nconst master = gsap.timeline();\nanimations.forEach(animation => {\n  const timing = animation.effect.getComputedTiming();\n  const duration = Number(timing.duration);\n  if (!duration) return;\n  animation.pause();\n  const clock = { time: 0 };\n  master.to(clock, {\n    time: duration + Math.max(0, timing.delay),\n    duration: (duration + Math.max(0, timing.delay)) / 1000,\n    repeat: timing.iterations === Infinity ? -1 : 0,\n    ease: "none", // linear clock; easing lives in the actual CSS keyframes\n    onUpdate: () => { animation.currentTime = clock.time; }\n  }, 0);\n});\n// master.pause(); master.play(); master.restart();\n// Respect the same reduced-motion preference as the archive.\nif (matchMedia("(prefers-reduced-motion: reduce)").matches) {\n  master.kill();\n  animations.forEach(a => { a.currentTime = Number(a.effect.getComputedTiming().duration) * .6; });\n}';
+ }
+}
 
     document.getElementById('close-inspector-btn').addEventListener('click', closeInspector);
     inspectorModal.addEventListener('click', (e) => {
@@ -1831,7 +1772,7 @@ tl.fromTo(".atelier-preset-${slug}",
         document.getElementById('inspector-stock-label').textContent = STOCK_LABELS[stock] || '300GSM IVORY COTTON';
 
         document.querySelectorAll('.stock-btn').forEach((b) => b.classList.remove('ring-2', 'ring-gold'));
-        btn.classList.add('ring-2', 'ring-gold');
+        btn.classList.add('ring-2', 'ring-gold');renderInspectorCode();
       });
     });
 
@@ -1946,6 +1887,23 @@ heroStage.setAttribute('role','button');heroStage.setAttribute('tabindex','0');h
 const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 function applyMotionPreference(){if(motionPreference.matches){state.parallaxEnabled=false;parallaxEls.forEach(e=>e.style.transform='none');document.getElementById('parallax-state-label').textContent='OFF';}updateScrollEffects();}
 motionPreference.addEventListener('change',applyMotionPreference);applyMotionPreference();
+
+
+const heroFoil=document.createElement('div');heroFoil.className='hero-foil-pass';heroLayerGold.append(heroFoil);
+let heroBounds;heroStage.addEventListener('mouseenter',()=>heroBounds=heroStage.getBoundingClientRect());
+const heroTiltX=gsap.quickTo(heroPivot,'rotationX',{duration:.7,ease:'power3.out'}),heroTiltY=gsap.quickTo(heroPivot,'rotationY',{duration:.7,ease:'power3.out'});
+if(!motionPreference.matches){
+ const intro=heroIntro=gsap.timeline({defaults:{ease:'power3.out'},onComplete:()=>{document.documentElement.dataset.heroReady='true'}});
+ intro.fromTo(heroLayerGold,{y:36,opacity:0},{y:0,opacity:1,duration:.45},0)
+ .fromTo(heroLayerVellum,{rotationX:-75,opacity:0},{rotationX:0,opacity:1,duration:.67},.18)
+ .fromTo(heroLayerFront,{rotationY:-65,opacity:0},{rotationY:0,opacity:1,duration:.72},.28)
+ .fromTo('.hero-line-inner',{yPercent:105,opacity:0},{yPercent:0,opacity:1,duration:.7,stagger:.09},.45)
+ .fromTo(heroFoil,{xPercent:-100,opacity:0},{xPercent:100,opacity:.65,duration:.75,ease:'power2.inOut'},.85)
+ .fromTo('#hero-layer-front .shadow-wax',{scale:1.08,opacity:0,rotation:-6},{scale:1,opacity:1,rotation:0,duration:.38,ease:'back.out(1.15)'},1.02)
+ .set(heroFoil,{opacity:0});
+ motionPreference.addEventListener('change',()=>{if(motionPreference.matches){intro.progress(1).kill();gsap.set([heroLayerGold,heroLayerVellum,heroLayerFront],{opacity:1});gsap.set('.hero-line-inner',{yPercent:0,opacity:1});heroTiltX(0);heroTiltY(0)}});
+}else document.documentElement.dataset.heroReady='true';
+document.addEventListener('visibilitychange',()=>document.documentElement.classList.toggle('page-idle',document.hidden));
 
 // Initial Boot
     renderCategoryPills();
